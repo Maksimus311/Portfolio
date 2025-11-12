@@ -1,0 +1,278 @@
+.contact {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  .container {
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: var(--primary-color);
+      text-align: center;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 500px;
+      margin: 0 auto;
+
+      input,
+      textarea {
+        padding: 0.75rem;
+        border: 1px solid var(--border-color);
+        border-radius: 5px;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        transition: border-color 0.3s ease;
+
+        &:focus {
+          outline: none;
+          border-color: var(--primary-color);
+        }
+      }
+
+      textarea {
+        resize: vertical;
+        min-height: 100px;
+      }
+
+      button {
+        padding: 0.75rem;
+        background-color: var(--primary-color);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          
+          background-color: color-mix(in srgb, var(--primary-color) 90%, black 10%);
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 2rem 1rem;
+
+    .container h2 {
+      font-size: 1.5rem;
+    }
+
+    form {
+      max-width: 100%;
+    }
+  }
+}
+
+.contactContainer {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.contactInfo p {
+  margin: 10px 0;
+}
+
+.socialLinks a {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 10px 15px;
+  background-color: color-mix(in srgb, var(--primary-color) 90%, black 10%); 
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.socialLinks a:hover {
+  opacity: 0.8;
+}
+
+.contactContainer {
+  max-width: 600px; /* Ограничиваем ширину, чтобы не выходило за поля */
+  margin: 0 auto; /* Центрируем контейнер */
+  padding: 20px;
+  text-align: center; /* Центрируем текст внутри */
+}
+
+.contactHeader {
+  margin-bottom: 20px; /* Отступ снизу для заголовка */
+}
+
+.contactInfo p {
+  margin: 10px 0;
+  text-align: left; 
+}
+
+.socialLinks {
+  margin-top: 20px;
+}
+
+.socialLinks a {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 10px 15px;
+  background-color: color-mix(in srgb, var(--primary-color) 90%, black 10%); 
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.socialLinks a:hover {
+  opacity: 0.8;
+}
+
+.contactContainer {
+  max-width: 600px; /* Ограничивает ширину контейнера, чтобы текст не выходил за поля */
+  margin: 0 auto; /* Центрирует контейнер на странице */
+  padding: 20px; /* Добавляет отступы внутри */
+  text-align: center; /* Центрирует текст по умолчанию */
+  width: 100%; /* Занимает всю ширину, но ограничена max-width */
+}
+
+.contactHeader {
+  margin-bottom: 20px; /* Отступ снизу от заголовка */
+  text-align: center; /* Явно центрирует заголовок и параграф */
+  width: 100%; /* Гарантирует, что не выходит за границы */
+}
+
+.contactHeader h2 {
+  font-size: 2rem; 
+  margin: 0; /* Убирает стандартные отступы браузера */
+}
+
+.contactHeader p {
+  font-size: 1rem; /* Размер параграфа */
+  margin: 10px 0 0 0; /* Небольшой отступ сверху */
+}
+
+/* Остальные стили для контактной информации */
+.contactInfo p {
+  margin: 10px 0;
+  text-align: left; 
+}
+
+.socialLinks {
+  margin-top: 20px;
+}
+
+.socialLinks a {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 10px 15px;
+  background-color: color-mix(in srgb, var(--primary-color) 90%, black 10%); 
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.socialLinks a:hover {
+  opacity: 0.8;
+}
+
+.socialLinks {
+  margin-top: 1rem;
+}
+
+.linksContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  align-items: flex-start;
+}
+
+.link {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 1.2rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #007bff;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+
+  &:hover {
+    background-color: #007bff;
+    color: white;
+  }
+}
+
+
+.logoContainer {
+  display: flex; /* Центрирование */
+  justify-content: center; /* По горизонтали */
+  align-items: center; /* По вертикали */
+  margin-top: 2rem; /* Отступ сверху от соцсетей */
+}
+
+.logo {
+  width: 150px; /* Ширина — подкорректируй */
+  height: auto; /* Автоматическая высота для пропорций */
+  max-width: 100%; /* Адаптивность */
+}
+
+
+.socialLinks {
+  margin-top: 1rem;
+}
+
+.linksContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.link {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 1.2rem;
+  padding: 0.5rem 1rem;
+  transition: background-color 0.3s, color 0.3s;
+  display: flex; /* Чтобы иконка центрировалась внутри ссылки */
+  justify-content: center; /* Центрирование иконки */
+  align-items: center; /* Центрирование иконки */
+
+}
+
+.icon {
+  width: 40px; /* Ширина иконки — подкорректируй */
+  height: 40px; /* Высота иконки — подкорректируй */
+  object-fit: contain; /* Сохраняет пропорции */
+}
+
+.logoContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+  max-width: 100%;
+}
+
+.link {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+  border: none !important; 
+  outline: none !important; 
+  background: none !important; 
+  color: inherit !important; 
+  padding: 0 !important; 
+  margin: 0 !important; 
+  box-shadow: none !important; 
+  transition: none !important; 
+}
+
+
+

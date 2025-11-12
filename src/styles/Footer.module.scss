@@ -1,0 +1,64 @@
+.footer {
+  background-color: var(--secondary-color);
+  border-top: 1px solid var(--border-color);
+  padding: 2rem 0;
+  margin-top: auto;
+  transition: background-color 0.3s ease;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    p {
+      color: var(--text-color);
+    }
+
+    .social {
+      display: flex;
+      gap: 1rem;
+
+      a {
+        color: var(--primary-color);
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: var(--text-color);
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+      gap: 1rem;
+      text-align: center;
+    }
+  }
+}
+
+.footer {
+  position: fixed; /* Фиксируем внизу страницы */
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--primary-color); 
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  z-index: 1000; /* Чтобы был поверх остального */
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
